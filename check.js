@@ -40,14 +40,14 @@ assert.strictEqual(pages.length, n, 'pages ' + pages.length + ' != terms ' + n);
 const one = fs.readFileSync(__dirname + '/rag/index.html', 'utf8');
 has(one, '<link rel="canonical"', '<h1 class="w">', '<meta name="description"');
 const idx = fs.readFileSync(__dirname + '/index.html', 'utf8'); // 첫 화면도 JS 없이 내용, 링크가 보여야 한다
-has(idx, '<link rel="canonical" href="https://macultist.kr/aiterms/"', '<h1>', 'og:title', 'href="./rag/"');
+has(idx, '<link rel="canonical" href="https://app.macultist.com/aiterms/"', '<h1>', 'og:title', 'href="./rag/"');
 assert.strictEqual(new Set(idx.match(/href="\.\/[a-z0-9-]+\/"/g)).size, n);
 assert.strictEqual((fs.readFileSync(__dirname + '/sitemap.xml', 'utf8').match(/<loc>/g) || []).length, n + 2);
 has(page('?tag=' + encodeURIComponent('에이전트')), 'pagehead');
 has(page('?view=notation'), 'AI 바로쓰기');
 for (const t of ['word', 'idiom', 'def', 'ex', 'spell']) page('?q=AI&tab=' + t);
 console.log('check ok');
-for (const f of ['index.html', 'shap/index.html']) assert(fs.readFileSync(__dirname + '/' + f, 'utf8').includes('og:image" content="https://macultist.kr/aiterms/og.png'), 'og:image ' + f);   // 링크 미리보기 그림
+for (const f of ['index.html', 'shap/index.html']) assert(fs.readFileSync(__dirname + '/' + f, 'utf8').includes('og:image" content="https://app.macultist.com/aiterms/og.png'), 'og:image ' + f);   // 링크 미리보기 그림
 // 긴 작대기(— –)는 쓰지 않는다. 대신 -
 for (const f of ['index.html', 'privacy.html', 'app.js', 'data/terms.js']) assert(!/[—–―]/.test(fs.readFileSync(__dirname + '/' + f, 'utf8')), '긴 작대기 ' + f);
 // 검색어는 밖으로 안 보낸다: GA 에는 ?q= 뺀 주소, 쿠팡 광고에는 출처만

@@ -1,7 +1,7 @@
 // 용어별 정적 페이지 만들기: node build.js
 // data/terms.js 를 읽어 첫 화면 index.html, <slug>/index.html(주소 /aiterms/rag/ 꼴), sitemap.xml 을 만든다. 화면은 app.js 가 그리는 것을 그대로 미리 그려 넣는다(검색 로봇용, JS 가 다시 덮어씀).
 const fs = require('fs'), vm = require('vm'), path = require('path');
-const SITE = 'https://macultist.kr/aiterms/';
+const SITE = 'https://app.macultist.com/aiterms/';
 const dir = __dirname, read = f => fs.readFileSync(path.join(dir, f), 'utf8');
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
