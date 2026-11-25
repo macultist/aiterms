@@ -106,41 +106,32 @@ const wordbookBox = () => {
 function home() {
   document.body.className = 'home';
   const r = recent();
-  const fixes = T.filter(t => t.note.no.length && t.note.tip && !/허용|널리|흔|혼동|다른/.test(t.note.no[0]));
-  const cardsFix = pickDaily(fixes, 3, 1).map(t => `<a class="card" href="${qs({ q: t.term, tab: 'spell' })}">
-      <span class="q">AI 바로쓰기</span>
-      <span class="fix"><span class="bad">${esc(strip(t.note.no[0]))}</span><span class="arr">→</span><span class="good">${esc(t.term)}</span></span>
-      <p>${esc(t.note.tip)}</p></a>`).join('');
-  const today = LV.flatMap((l, i) => pickDaily(T.filter(t => t.level === l), 2, i * 5)).map(t => `<a class="card" href="${ent(t)}">
-      <span>${lvBadge(t)}</span>
-      <span class="ttl">${esc(t.term)}<small>${esc(t.en)}</small></span>
-      <p>${esc(t.defs[0].text)}</p>
-      <span class="meta">${topics(t).map(x => '#' + esc(x)).join(' ')}</span></a>`).join('');
-  const pills = allTopics.map(([x, n], i) => { const [b, c] = PALETTE[i % PALETTE.length]; return `<a class="pill" style="background:${b};color:${c}" href="${qs({ tag: x })}">#${esc(x)}<small>${n}</small></a>`; }).join('');
+  const td = pickDaily(T, 1, 3)[0];
+  const ex = td.ex && td.ex[0] ? `<p class="td-ex">예문: ${esc(td.ex[0])}</p>` : '';
+  // 새로 올린 말: checked 날짜가 가장 늦은 순(같은 날은 terms.js 순서)
+  const fresh = [...T].sort((a, b) => (b.checked || '').localeCompare(a.checked || '')).slice(0, 6);
+  const freshLi = fresh.map((t, i) => `<li><span class="no">${i + 1}</span><div><a class="fw" href="${ent(t)}">${esc(t.term)}</a> ${lvBadge(t)}<span class="date">${(t.checked || '').slice(5).replace('-', '.')}</span><p>${esc(t.defs[0].text)}</p></div></li>`).join('');
   const cnt = l => T.filter(t => t.level === l).length;
 
   return `<header class="gnb">${logo}<nav><a href="${qs({ view: 'all' })}">전체 용어</a><a href="${qs({ view: 'notation' })}">AI 바로쓰기</a><a href="${qs({ view: 'wordbook' })}">내 단어장</a></nav></header>
   <section class="hero">
-    <h1><em>AI</em> 용어사전</h1>
-    <p class="sub">일상 말부터 실무 용어, 더 나아가 전문 용어까지.</p>
+    <h1 class="sr">AI 용어사전</h1>
     ${searchForm(true)}
     ${r.length ? `<div class="recent"><span class="lbl">최근 검색어</span>${recentChips(5)}<span data-morechips hidden>${r.slice(5).map(w => `<span class="chip"><a href="${qs({ q: w })}">${esc(w)}</a><button data-del="${esc(w)}" aria-label="${esc(w)} 지우기">×</button></span>`).join('')}</span><span class="ctl">${r.length > 5 ? '<button class="txtbtn" data-more>더보기</button>|' : ''}<button class="txtbtn" data-delall>모두삭제</button></span></div>` : ''}
   </section>
   <div class="wrap"><main>
-    <section class="blk"><div class="blk-h"><h2>AI 바로쓰기<small>헷갈리는 AI 용어 표기</small></h2><a href="${qs({ view: 'notation' })}">더보기 ›</a></div><div class="cards">${cardsFix}</div></section>
-    <section class="blk"><div class="blk-h"><h2>오늘의 AI 용어<small>날마다 바뀝니다</small></h2><a href="${qs({ view: 'all' })}">전체 용어 ›</a></div><div class="cards">${today}</div></section>
-    <section class="blk"><div class="blk-h"><h2>주제별 찾기</h2></div><div class="pills">${pills}</div></section>
+    <section class="panel today"><div class="panel-h"><h2><i class="dot"></i>오늘의 AI 용어</h2><small>날마다 바뀝니다</small></div>
+      <div class="td"><h3><a href="${ent(td)}">${esc(td.term)}</a> ${lvBadge(td)}</h3><p class="td-en">${esc(td.en)}</p><p class="td-def">${esc(td.defs[0].text)}</p>${ex}
+      <p class="td-more"><a href="${ent(td)}">자세한 뜻풀이와 관련 말 보기 ›</a></p></div></section>
+    <section class="panel"><div class="panel-h"><h2>새로 올린 말</h2><a href="${qs({ view: 'all' })}">전체 용어 ›</a></div><ol class="fresh">${freshLi}</ol></section>
     <section class="blk"><div class="blk-h"><h2>난이도별 전체 용어<small>${T.length}개</small></h2></div>${LV.map(l => { const li = t => `<li><a href="${ent(t)}">${esc(t.term)}</a></li>`, ts = T.filter(t => t.level === l);   // terms.js 가 난이도마다 많이 쓰는 순서
       return `<h3 class="idx-h">${lvBadge({ level: l })} ${LVNAME[l]}<small>${ts.length}개</small></h3><ul class="idx">${ts.slice(0, 20).map(li).join('')}</ul><ul class="idx" hidden>${ts.slice(20).map(li).join('')}</ul><button type="button" class="idx-more" data-more aria-expanded="false">펼치기</button>`; }).join('')}</section>
   </main>
   <aside>
-    <div class="links3"><a href="${qs({ view: 'wordbook' })}">내 단어장</a><a href="${qs({ view: 'all' })}">전체 용어</a><a href="${qs({ view: 'notation' })}">표기법</a></div>
-    <div class="box notice"><h3>공지사항</h3><ul>
-      <li><a href="${qs({ view: 'all' })}">AI 용어사전이 문을 열었습니다<span class="n">N</span></a><span class="date">2026.10.14</span></li>
-      <li><a href="${qs({ lv: '전문' })}">전문 용어 뜻풀이를 함께 실었습니다</a><span class="date">2026.10.14</span></li>
-    </ul></div>
-    <div class="box"><h3>난이도별 찾기</h3><ul class="lvlist">${LV.map(l => `<li><a href="${qs({ lv: l })}"><b>${lvBadge({ level: l })} ${LVNAME[l]}</b><span>${cnt(l)}개 ›</span></a></li>`).join('')}</ul></div>
-    <div class="btns2"><a href="${qs({ view: 'notation' })}">AI 바로쓰기</a><a href="${qs({ q: '할루시네이션' })}">많이 찾는 말</a></div>
+    <div class="box side"><h3>수준별 보기</h3><ul class="rows">
+      <li class="total"><a href="${qs({ view: 'all' })}"><b>전체 표제어</b><span>${T.length}개</span></a></li>
+      ${LV.map(l => `<li><a href="${qs({ lv: l })}"><b>${LVNAME[l]}</b><span>${cnt(l)}개</span></a></li>`).join('')}</ul></div>
+    <div class="box side"><h3>주요 주제</h3><ul class="rows">${allTopics.slice(0, 8).map(([x, n]) => `<li><a href="${qs({ tag: x })}"><b># ${esc(x)}</b><span>${n}개</span></a></li>`).join('')}</ul></div>
     ${wordbookBox()}
     ${tipsBox()}
   </aside></div>`;

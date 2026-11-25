@@ -14,7 +14,7 @@ function page(search, extra = {}) {
   return app.innerHTML || app.redirect;
 }
 const has = (s, ...xs) => xs.forEach(x => assert(s.includes(x), 'missing: ' + x));
-has(page(''), '용어사전', '주제별 찾기', '오늘의 AI 용어');
+has(page(''), '용어사전', '오늘의 AI 용어', '새로 올린 말', '수준별 보기', '주요 주제');
 has(page('?q=' + encodeURIComponent('프롬프트')), '<em>', 'class="w"', '프롬프트', '맞춤법/표기법');
 has(page('?q=' + encodeURIComponent('프롬트')), 'class="fixbar"', '프롬프트');           // 틀린 표기 → 바른 표기 안내
 has(page('?q=' + encodeURIComponent('생성형ai')), '생성형 AI');                          // 띄어쓰기 무시
@@ -40,7 +40,7 @@ assert.strictEqual(pages.length, n, 'pages ' + pages.length + ' != terms ' + n);
 const one = fs.readFileSync(__dirname + '/rag/index.html', 'utf8');
 has(one, '<link rel="canonical"', '<h1 class="w">', '<meta name="description"');
 const idx = fs.readFileSync(__dirname + '/index.html', 'utf8'); // 첫 화면도 JS 없이 내용, 링크가 보여야 한다
-has(idx, '<link rel="canonical" href="https://app.macultist.com/aiterms/"', '<h1>', 'og:title', 'href="./rag/"');
+has(idx, '<link rel="canonical" href="https://app.macultist.com/aiterms/"', '<h1', 'og:title', 'href="./rag/"');
 assert.strictEqual(new Set(idx.match(/href="\.\/[a-z0-9-]+\/"/g)).size, n);
 assert.strictEqual((fs.readFileSync(__dirname + '/sitemap.xml', 'utf8').match(/<loc>/g) || []).length, n + 2);
 has(page('?tag=' + encodeURIComponent('에이전트')), 'pagehead');
