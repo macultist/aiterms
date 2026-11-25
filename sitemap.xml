@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://app.macultist.com/aiterms/</loc><lastmod>2026-11-22</lastmod></url>
+<url><loc>https://app.macultist.com/aiterms/</loc><lastmod>2026-11-25</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/privacy.html</loc><lastmod>2026-10-15</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/artificial-intelligence/</loc><lastmod>2026-10-14</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/chatgpt/</loc><lastmod>2026-10-14</lastmod></url>
@@ -96,6 +96,7 @@
 <url><loc>https://app.macultist.com/aiterms/ai-layoffs/</loc><lastmod>2026-11-19</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/ai-glasses/</loc><lastmod>2026-11-19</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/ai-one-person-company/</loc><lastmod>2026-11-19</lastmod></url>
+<url><loc>https://app.macultist.com/aiterms/human-premium/</loc><lastmod>2026-11-25</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/llm/</loc><lastmod>2026-10-14</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/api/</loc><lastmod>2026-10-14</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/gpu/</loc><lastmod>2026-10-14</lastmod></url>
@@ -407,6 +408,9 @@
 <url><loc>https://app.macultist.com/aiterms/ai-teammate/</loc><lastmod>2026-11-19</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/intelligence-explosion/</loc><lastmod>2026-11-19</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/decision-model/</loc><lastmod>2026-11-19</lastmod></url>
+<url><loc>https://app.macultist.com/aiterms/patch-overload/</loc><lastmod>2026-11-25</lastmod></url>
+<url><loc>https://app.macultist.com/aiterms/ai-chip-remote-access-rule/</loc><lastmod>2026-11-25</lastmod></url>
+<url><loc>https://app.macultist.com/aiterms/ai-public-nuisance-lawsuit/</loc><lastmod>2026-11-25</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/neural-network/</loc><lastmod>2026-10-14</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/transformer/</loc><lastmod>2026-10-14</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/reinforcement-learning/</loc><lastmod>2026-10-14</lastmod></url>
