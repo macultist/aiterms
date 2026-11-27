@@ -110,7 +110,7 @@ function home() {
   const ex = td.ex && td.ex[0] ? `<p class="td-ex">예문: ${esc(td.ex[0])}</p>` : '';
   // 새로 올린 말: checked 날짜가 가장 늦은 순(같은 날은 terms.js 순서)
   const fresh = [...T].sort((a, b) => (b.checked || '').localeCompare(a.checked || '')).slice(0, 6);
-  const freshLi = fresh.map((t, i) => `<li><span class="no">${i + 1}</span><div><a class="fw" href="${ent(t)}">${esc(t.term)}</a> ${lvBadge(t)}<span class="date">${(t.checked || '').slice(5).replace('-', '.')}</span><p>${esc(t.defs[0].text)}</p></div></li>`).join('');
+  const freshLi = fresh.map((t, i) => `<li><span class="no">${i + 1}</span><div><a class="fw" href="${ent(t)}">${esc(t.term)}</a> ${lvBadge(t)}<span class="date">${esc((t.checked || '').slice(5).replace('-', '.'))}</span><p>${esc(t.defs[0].text)}</p></div></li>`).join('');
   const cnt = l => T.filter(t => t.level === l).length;
 
   return `<header class="gnb">${logo}<nav><a href="${qs({ view: 'all' })}">전체 용어</a><a href="${qs({ view: 'notation' })}">AI 바로쓰기</a><a href="${qs({ view: 'wordbook' })}">내 단어장</a></nav></header>
