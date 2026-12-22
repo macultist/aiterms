@@ -1,7 +1,7 @@
 :root{--g:#03c75a;--gd:#00a347;--blue:#2453d6;--t:#222;--t2:#555;--t3:#8f939a;--line:#e5e8eb;--soft:#f0f1f3;--bg:#f5f6f8;--fs:1}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;font-family:Pretendard,-apple-system,BlinkMacSystemFont,system-ui,sans-serif;color:var(--t);background:#fff;font-size:15px;line-height:1.6;word-break:keep-all;overflow-wrap:anywhere}
+body{margin:0;font-family:"Apple SD Gothic Neo",Pretendard,-apple-system,BlinkMacSystemFont,system-ui,sans-serif;color:var(--t);background:#fff;font-size:15px;line-height:1.6;word-break:keep-all;overflow-wrap:anywhere}
 body.res{background:var(--bg)}
 a{color:inherit;text-decoration:none}
 button,input{font:inherit;color:inherit}
