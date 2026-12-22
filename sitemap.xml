@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://app.macultist.com/aiterms/</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://app.macultist.com/aiterms/</loc><lastmod>2026-12-22</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/privacy.html</loc><lastmod>2026-10-15</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/artificial-intelligence/</loc><lastmod>2026-10-14</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/chatgpt/</loc><lastmod>2026-10-14</lastmod></url>
@@ -56,6 +56,8 @@
 <url><loc>https://app.macultist.com/aiterms/ai-tutor/</loc><lastmod>2026-10-15</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/generative-search/</loc><lastmod>2026-10-15</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/ai-bubble/</loc><lastmod>2026-10-15</lastmod></url>
+<url><loc>https://app.macultist.com/aiterms/ai-slop/</loc><lastmod>2026-12-23</lastmod></url>
+<url><loc>https://app.macultist.com/aiterms/slopaganda/</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/digital-human/</loc><lastmod>2026-10-15</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/text-to-video/</loc><lastmod>2026-10-15</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/filter-bubble/</loc><lastmod>2026-10-15</lastmod></url>
@@ -88,15 +90,18 @@
 <url><loc>https://app.macultist.com/aiterms/next-token-prediction/</loc><lastmod>2026-10-15</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/kill-switch/</loc><lastmod>2026-10-17</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/superintelligence/</loc><lastmod>2026-10-17</lastmod></url>
+<url><loc>https://app.macultist.com/aiterms/ai-doomer/</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/rogue-ai-agent/</loc><lastmod>2026-10-31</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/agentic-hacking/</loc><lastmod>2026-10-31</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/ai-music/</loc><lastmod>2026-10-31</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/space-data-center/</loc><lastmod>2026-11-19</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/ai-companion/</loc><lastmod>2026-11-19</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/ai-layoffs/</loc><lastmod>2026-11-19</lastmod></url>
+<url><loc>https://app.macultist.com/aiterms/gyurareru/</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/ai-glasses/</loc><lastmod>2026-11-19</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/ai-one-person-company/</loc><lastmod>2026-11-19</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/human-premium/</loc><lastmod>2026-11-25</lastmod></url>
+<url><loc>https://app.macultist.com/aiterms/agency/</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/ai-phone-agent/</loc><lastmod>2026-11-30</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/data-center-backlash/</loc><lastmod>2026-11-30</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/ai-psychosis/</loc><lastmod>2026-11-30</lastmod></url>
@@ -369,6 +374,7 @@
 <url><loc>https://app.macultist.com/aiterms/shap/</loc><lastmod>2026-10-15</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/feature-importance/</loc><lastmod>2026-10-15</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/sycophancy/</loc><lastmod>2026-10-15</lastmod></url>
+<url><loc>https://app.macultist.com/aiterms/epistemia/</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/use-case/</loc><lastmod>2026-10-15</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/taxonomy/</loc><lastmod>2026-10-15</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/geo/</loc><lastmod>2026-10-15</lastmod></url>
@@ -393,19 +399,23 @@
 <url><loc>https://app.macultist.com/aiterms/agent-swarm/</loc><lastmod>2026-10-16</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/harness-engineering/</loc><lastmod>2026-10-16</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/high-impact-ai/</loc><lastmod>2026-10-16</lastmod></url>
+<url><loc>https://app.macultist.com/aiterms/ai-bill-of-rights/</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/agentic-commerce/</loc><lastmod>2026-10-16</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/ai-self-replication/</loc><lastmod>2026-10-17</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/sandbox-escape/</loc><lastmod>2026-10-17</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/frontier-model/</loc><lastmod>2026-10-17</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/ai-incident-reporting/</loc><lastmod>2026-10-17</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/monitor-tampering/</loc><lastmod>2026-10-31</lastmod></url>
+<url><loc>https://app.macultist.com/aiterms/neuralese/</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/ai-vulnerability-discovery/</loc><lastmod>2026-10-31</lastmod></url>
+<url><loc>https://app.macultist.com/aiterms/ai-cryptanalysis/</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/agent-identity/</loc><lastmod>2026-10-31</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/guardian-agent/</loc><lastmod>2026-10-31</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/neocloud/</loc><lastmod>2026-10-31</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/hyperscaler/</loc><lastmod>2026-10-31</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/compute-futures/</loc><lastmod>2026-11-09</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/circular-financing/</loc><lastmod>2026-10-31</lastmod></url>
+<url><loc>https://app.macultist.com/aiterms/token-tax/</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/self-driving-lab/</loc><lastmod>2026-10-31</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/recursive-self-improvement/</loc><lastmod>2026-11-19</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/ai-teammate/</loc><lastmod>2026-11-19</lastmod></url>
@@ -580,5 +590,6 @@
 <url><loc>https://app.macultist.com/aiterms/ontology/</loc><lastmod>2026-10-15</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/looped-transformer/</loc><lastmod>2026-10-16</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/safety-case/</loc><lastmod>2026-10-16</lastmod></url>
+<url><loc>https://app.macultist.com/aiterms/agent-self-governance/</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/superhuman-ai-researcher/</loc><lastmod>2026-11-19</lastmod></url>
 </urlset>
