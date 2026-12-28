@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://app.macultist.com/aiterms/</loc><lastmod>2026-12-22</lastmod></url>
+<url><loc>https://app.macultist.com/aiterms/</loc><lastmod>2026-12-28</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/privacy.html</loc><lastmod>2026-10-15</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/artificial-intelligence/</loc><lastmod>2026-10-14</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/chatgpt/</loc><lastmod>2026-10-14</lastmod></url>
@@ -592,4 +592,10 @@
 <url><loc>https://app.macultist.com/aiterms/safety-case/</loc><lastmod>2026-10-16</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/agent-self-governance/</loc><lastmod>2026-12-23</lastmod></url>
 <url><loc>https://app.macultist.com/aiterms/superhuman-ai-researcher/</loc><lastmod>2026-11-19</lastmod></url>
+<url><loc>https://app.macultist.com/aiterms/ai-chernobyl/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://app.macultist.com/aiterms/reverse-acquihire/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://app.macultist.com/aiterms/custom-ai-chip/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://app.macultist.com/aiterms/jepa/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://app.macultist.com/aiterms/spatial-intelligence/</loc><lastmod>2026-12-28</lastmod></url>
+<url><loc>https://app.macultist.com/aiterms/formal-verification/</loc><lastmod>2026-12-28</lastmod></url>
 </urlset>
